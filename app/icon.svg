@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lumosity Skill Builder memory grid icon">
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="#f46b43"/>
+  <g transform="translate(12 12)">
+    <rect x="0" y="0" width="11" height="11" rx="3" fill="#fff8f1"/>
+    <rect x="14" y="0" width="11" height="11" rx="3" fill="#43c8bc"/>
+    <rect x="28" y="0" width="11" height="11" rx="3" fill="#fff8f1"/>
+    <rect x="0" y="14" width="11" height="11" rx="3" fill="#fff8f1"/>
+    <rect x="14" y="14" width="11" height="11" rx="3" fill="#ffc45b"/>
+    <rect x="28" y="14" width="11" height="11" rx="3" fill="#fff8f1"/>
+    <rect x="0" y="28" width="11" height="11" rx="3" fill="#43c8bc"/>
+    <rect x="14" y="28" width="11" height="11" rx="3" fill="#fff8f1"/>
+    <rect x="28" y="28" width="11" height="11" rx="3" fill="#fff8f1"/>
+  </g>
+</svg>
