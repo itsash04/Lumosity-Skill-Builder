@@ -486,7 +486,7 @@ export default function PortfolioExperience() {
       </section>
 
       <section className="stats-strip" aria-label="Project details">
-        <div><span>PROJECT TYPE</span><strong>EdTech Project</strong></div>
+        <div><span>PROJECT TYPE</span><strong>Redesigning App - Lumosity</strong></div>
         <div><span>CORE ACTIVITY</span><strong>Memory Matrix</strong></div>
         <div><span>LESSON LENGTH</span><strong>5 minutes</strong></div>
         <div><span>COMPONENT SKILLS</span><strong>Grouping + mapping</strong></div>
