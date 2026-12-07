@@ -614,7 +614,7 @@ export default function PortfolioExperience() {
       </section>
 
       <footer className="site-footer">
-        <div className="footer-main"><LumosityBrand footer /><p>A Educational Technology Project Design Portfolio<br />Aishwaryaa Shree Muralitharan</p><div className="footer-links"><a href="#overview">Back to top ↑</a><a href={FIGMA_URL} target="_blank" rel="noreferrer">Figma ↗</a><a href="/api/project" target="_blank" rel="noreferrer">Project data ↗</a></div></div>
+        <div className="footer-main"><LumosityBrand footer /><p>Ed Tech Project Design Portfolio<br />Aishwaryaa Shree Muralitharan</p><div className="footer-links"><a href="#overview">Back to top ↑</a><a href={FIGMA_URL} target="_blank" rel="noreferrer">Figma ↗</a><a href="/api/project" target="_blank" rel="noreferrer">Project data ↗</a></div></div>
         <div className="footer-bottom"><span>Lumosity and its logo are shown for identification only; this project is not affiliated with or endorsed by Lumos Labs.</span><span>Built with Next.js · Deployed on Vercel</span></div>
       </footer>
 
