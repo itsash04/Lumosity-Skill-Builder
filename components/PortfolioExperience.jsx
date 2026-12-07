@@ -427,7 +427,7 @@ export default function PortfolioExperience() {
   }, []);
 
   const shareProject = async () => {
-    const shareData = { title: 'Lumosity Skill Builder', text: 'Explore my UX / EdTech case study.', url: window.location.href };
+    const shareData = { title: 'Lumosity Skill Builder', text: 'Explore my Ed Tech Project Case Study.', url: window.location.href };
     try {
       if (navigator.share) await navigator.share(shareData);
       else {
@@ -462,7 +462,7 @@ export default function PortfolioExperience() {
       <section className="hero-section" id="top">
         <div className="hero-orb hero-orb-one" /><div className="hero-orb hero-orb-two" />
         <div className="hero-content">
-          <div className="hero-kicker"><span className="kicker-dot" /> UX / EDUCATIONAL TECHNOLOGY CASE STUDY <span className="kicker-line" /></div>
+          <div className="hero-kicker"><span className="kicker-dot" /> EDUCATIONAL TECHNOLOGY PROJECT PORTFOLIO <span className="kicker-line" /></div>
           <h1>Make the strategy<br /><em>visible.</em></h1>
           <p className="hero-lede">From remembering tiles to learning how to remember. A five-minute Skill Builder experience that teaches the component skills behind Memory Matrix.</p>
           <div className="hero-author"><span className="author-avatar">AS</span><div><strong>Aishwaryaa Shree Muralitharan</strong><span>Individual feature contribution · Group 10</span></div></div>
@@ -486,7 +486,7 @@ export default function PortfolioExperience() {
       </section>
 
       <section className="stats-strip" aria-label="Project details">
-        <div><span>PROJECT TYPE</span><strong>UX / EdTech case study</strong></div>
+        <div><span>PROJECT TYPE</span><strong>EdTech Project</strong></div>
         <div><span>CORE ACTIVITY</span><strong>Memory Matrix</strong></div>
         <div><span>LESSON LENGTH</span><strong>5 minutes</strong></div>
         <div><span>COMPONENT SKILLS</span><strong>Grouping + mapping</strong></div>
@@ -614,8 +614,8 @@ export default function PortfolioExperience() {
       </section>
 
       <footer className="site-footer">
-        <div className="footer-main"><LumosityBrand footer /><p>A UX / Educational Technology case study<br />Aishwaryaa Shree Muralitharan</p><div className="footer-links"><a href="#overview">Back to top ↑</a><a href={FIGMA_URL} target="_blank" rel="noreferrer">Figma ↗</a><a href="/api/project" target="_blank" rel="noreferrer">Project data ↗</a></div></div>
-        <div className="footer-bottom"><span>Independent academic redesign. Lumosity and its logo are shown for identification only; this project is not affiliated with or endorsed by Lumos Labs.</span><span>Built with Next.js · Deployed on Vercel</span></div>
+        <div className="footer-main"><LumosityBrand footer /><p>A Educational Technology Project Design Portfolio<br />Aishwaryaa Shree Muralitharan</p><div className="footer-links"><a href="#overview">Back to top ↑</a><a href={FIGMA_URL} target="_blank" rel="noreferrer">Figma ↗</a><a href="/api/project" target="_blank" rel="noreferrer">Project data ↗</a></div></div>
+        <div className="footer-bottom"><span>Lumosity and its logo are shown for identification only; this project is not affiliated with or endorsed by Lumos Labs.</span><span>Built with Next.js · Deployed on Vercel</span></div>
       </footer>
 
       <Lightbox item={lightboxItem} items={galleryItems} onClose={closeLightbox} onChange={changeLightbox} />
