@@ -465,7 +465,7 @@ export default function PortfolioExperience() {
           <div className="hero-kicker"><span className="kicker-dot" /> EDUCATIONAL TECHNOLOGY PROJECT PORTFOLIO <span className="kicker-line" /></div>
           <h1>Make the strategy<br /><em>visible.</em></h1>
           <p className="hero-lede">From remembering tiles to learning how to remember. A five-minute Skill Builder experience that teaches the component skills behind Memory Matrix.</p>
-          <div className="hero-author"><span className="author-avatar">AS</span><div><strong>Aishwaryaa Shree Muralitharan</strong><span>Individual feature contribution · Group 10</span></div></div>
+          <div className="hero-author"><span className="author-avatar">AS</span><div><strong>Aishwaryaa Shree Muralitharan</strong><span>Component Skills Challenege · Group 10</span></div></div>
           <div className="hero-actions"><a className="button button-dark" href="#overview">Explore the case study <ArrowIcon /></a><a className="button button-outline" href={FIGMA_URL} target="_blank" rel="noreferrer">Open final prototype <ArrowIcon diagonal /></a></div>
           <div className="hero-scroll-note"><span className="scroll-line" /> SCROLL TO EXPLORE</div>
         </div>
