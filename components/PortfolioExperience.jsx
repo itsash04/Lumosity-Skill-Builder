@@ -48,7 +48,7 @@ const galleryItems = [
     alt: 'Low-fidelity storyboard screens showing the lesson journey',
     title: 'Early Screen Designs',
     category: 'Initial Sketches',
-    description: 'First versions of Screen Deisgns and Colour Schema',
+    description: 'First versions of screen design and colour schema',
     width: 612,
     height: 678,
   },
